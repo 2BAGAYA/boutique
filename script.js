@@ -55,7 +55,9 @@ const ordinateurs = [
 
         images: [
             "images/hp-430-g8/face.jpg",
-            "images/hp-430-g8/cote.jpg"
+            "images/hp-430-g8/cote.jpg",
+            "images/hp-430-g8/arriere.jpg",
+            "images/hp-430-g8/clavier.jpg"
         ]
     },
 
@@ -72,7 +74,63 @@ const ordinateurs = [
 
         images: [
             "images/lenovo-t490/face.jpg",
-            "images/lenovo-t490/cote.jpg"
+            "images/lenovo-t490/cote.jpg",
+            "images/lenovo-t490/arriere.jpg",
+            "images/lenovo-t490/clavier.jpg"
+        ]
+    },
+
+    {
+        nom: "ordinateur5",
+        marque: "Lenovo",
+
+        processeur: "Intel Core i7 8e génération",
+        ram: "32 Go RAM",
+        stockage: "512 Go SSD",
+
+        prix: 200000,
+
+        images: [
+            "images/ordinateur5/face.jpg",
+            "images/ordinateur5/cote.jpg",
+            "images/ordinateur5/arriere.jpg",
+            "images/ordinateur5/clavier.jpg"
+        ]
+    },
+
+    {
+        nom: "ordinateur6",
+        marque: "Lenovo",
+
+        processeur: "Intel Core i7 8e génération",
+        ram: "32 Go RAM",
+        stockage: "512 Go SSD",
+
+        prix: 200000,
+
+        images: [
+            "images/ordinateur6/face.jpg",
+            "images/ordinateur6/cote.jpg",
+            "images/ordinateur6/arriere.jpg",
+            "images/ordinateur6/clavier.jpg"
+        ]
+    },
+
+    {
+        nom: "ordinateur7",
+        marque: "Lenovo",
+
+        processeur: "Intel Core i7 8e génération",
+        ram: "32 Go RAM",
+        stockage: "512 Go SSD",
+
+        prix: 200000,
+
+        images: [
+            "images/ordinateur7/face.jpg",
+            "images/ordinateur7/cote.jpg",
+            "images/ordinateur7/arriere.jpg",
+            "images/ordinateur7/clavier.jpg"
         ]
     }
 
