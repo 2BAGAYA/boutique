@@ -105,8 +105,8 @@ img { display: block; max-width: 100%; }
 
 .hero {
     padding: clamp(56px, 10vw, 112px) 0;
-    background: linear-gradient(120deg, var(--nuit), var(--bleu));
-    color: white;
+    background: white;
+    color: black;
 }
 
 .hero h1 {
@@ -114,13 +114,14 @@ img { display: block; max-width: 100%; }
     margin-bottom: 18px;
     font-size: clamp(2rem, 5.5vw, 3.4rem);
     line-height: 1.15;
+    color: black;
 }
 
 .hero p {
     max-width: 46ch;
     margin-bottom: 30px;
     font-size: 1.1rem;
-    color: #dbe4f3;
+    color: black
 }
 
 
@@ -345,19 +346,20 @@ body:has(.lightbox[open]) { overflow: hidden; }
 
 .contact {
     padding: 64px 0;
-    background: var(--nuit);
-    color: white;
+    background-color: white;
+    color: black;
     text-align: center;
 }
 
-.contact p { margin: 14px 0 26px; color: #dbe4f3; }
+.contact p { margin: 14px 0 26px; color: black; }
 
 footer {
     padding: 28px 16px;
-    background: var(--nuit-fonce);
-    color: #b8c2d6;
+    color: white;
     font-size: 0.9rem;
     text-align: center;
+    background: rgba(16, 28, 53, 0.94);
+    
 }
 
 .footer-logo {
@@ -369,6 +371,7 @@ footer {
     color: white;
     font-size: 1.2rem;
     font-weight: 700;
+    
 }
 
 .footer-logo img {
