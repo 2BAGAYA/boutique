@@ -4,21 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BAGAYA-Tech : vente d'ordinateurs portables. Commandez directement sur WhatsApp.">
+    <meta name="theme-color" content="#101c35">
 
     <title>BAGAYA-Tech | Vente d'ordinateurs</title>
 
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="images/logo.jpg">
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
 </head>
 
 <body>
 
     <!-- NAVIGATION -->
-    <header>
+    <header class="site-header">
         <nav class="navbar">
 
             <a href="#accueil" class="logo">
-                <img src="images/logo.jpg" alt="Logo BAGAYA-Tech">
+                <img src="images/logo.jpg" alt="">
                 <span>BAGAYA-Tech</span>
             </a>
 
@@ -32,92 +34,67 @@
     </header>
 
 
-    <!-- ACCUEIL -->
-    <section class="hero" id="accueil">
+    <main>
 
-        <div>
-            <h1>La technologie à votre portée</h1>
-
-            <p>
-                Découvrez notre sélection d'ordinateurs
-                performants adaptés à vos besoins.
-            </p>
-
-            <a href="#ordinateurs" class="btn">
-                Découvrir nos offres
-            </a>
-        </div>
-
-    </section>
+        <!-- ACCUEIL -->
+        <section class="hero" id="accueil">
+            <div class="wrap">
+                <h1>La technologie à votre portée</h1>
+                <p>Découvrez notre sélection d'ordinateurs performants, adaptés à vos besoins.</p>
+                <a href="#ordinateurs" class="btn">Découvrir nos offres</a>
+            </div>
+        </section>
 
 
-    <!-- CATALOGUE -->
-    <section class="products-section" id="ordinateurs">
+        <!-- CATALOGUE -->
+        <section class="products-section" id="ordinateurs">
+            <div class="wrap">
 
-        <h2>Nos ordinateurs disponibles</h2>
+                <h2>Nos ordinateurs disponibles</h2>
+                <p class="subtitle">Découvrez nos ordinateurs sous différents angles.</p>
 
-        <p class="subtitle">
-            Découvrez nos ordinateurs sous différents angles.
-        </p>
+                <!-- FILTRES (créés automatiquement à partir des marques) -->
+                <div class="filters" id="filters" role="group" aria-label="Filtrer par marque"></div>
 
+                <p class="result-count" id="resultCount" aria-live="polite"></p>
 
-        <!-- FILTRES -->
-        <div class="filters">
+                <!-- PRODUITS -->
+                <div class="products-container" id="productsContainer"></div>
 
-            <button class="filter active" data-brand="Tous">
-                Tous
-            </button>
-
-            <button class="filter" data-brand="Dell">
-                Dell
-            </button>
-
-            <button class="filter" data-brand="HP">
-                HP
-            </button>
-
-            <button class="filter" data-brand="Lenovo">
-                Lenovo
-            </button>
-
-        </div>
+            </div>
+        </section>
 
 
-        <!-- PRODUITS -->
-        <div class="products-container" id="productsContainer"></div>
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2>Besoin d'un ordinateur ?</h2>
+                <p>Contactez BAGAYA-Tech pour plus d'informations.</p>
+                <a class="btn btn-whatsapp" id="contactLink" href="https://wa.me/22673222072"
+                   target="_blank" rel="noopener">Nous contacter sur WhatsApp</a>
+            </div>
+        </section>
 
-    </section>
-
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-
-        <h2>Besoin d'un ordinateur ?</h2>
-
-        <p>
-            Contactez BAGAYA-Tech pour plus d'informations.
-        </p>
-
-        <a href="https://wa.me/22673222072"
-           class="btn"
-           target="_blank">
-            Nous contacter sur WhatsApp
-        </a>
-
-    </section>
+    </main>
 
 
     <!-- PIED DE PAGE -->
     <footer>
-
         <div class="footer-logo">
-            <img src="images/logo.jpg" alt="BAGAYA-Tech">
+            <img src="images/logo.jpg" alt="">
             <span>BAGAYA-Tech</span>
         </div>
-
         <p>© 2026 BAGAYA-Tech - Tous droits réservés.</p>
-
     </footer>
+
+
+    <!-- PHOTO EN GRAND -->
+    <dialog class="lightbox" id="lightbox" aria-label="Photo agrandie">
+        <button type="button" class="lb-close" aria-label="Fermer">×</button>
+        <button type="button" class="lb-nav lb-prev" aria-label="Photo précédente">‹</button>
+        <img id="lightboxImage" src="" alt="">
+        <button type="button" class="lb-nav lb-next" aria-label="Photo suivante">›</button>
+    </dialog>
 
 
     <script src="script.js"></script>
