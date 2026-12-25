@@ -1,72 +1,126 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="fr">
 
-\<html lang="fr"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>BAGAYA-Tech | Nos ordinateurs\</title>     \<link rel="stylesheet" href="style.css"> \</head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-\<body>
+    <title>BAGAYA-Tech | Vente d'ordinateurs</title>
 
-```
-<!-- NAVIGATION -->
-<header>
-    <nav class="navbar">
-        <h2 class="logo">BAGAYA<span>-Tech</span></h2>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
 
-        <ul>
-            <li><a href="#accueil">Accueil</a></li>
-            <li><a href="#ordinateurs">Nos ordinateurs</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+<body>
 
-<!-- SECTION ACCUEIL -->
-<section class="hero" id="accueil">
-    <div>
-        <h1>La technologie à votre portée</h1>
-        <p>
-            Découvrez notre sélection d'ordinateurs
-            performants adaptés à vos besoins.
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#accueil" class="logo">
+                <img src="images/logo.png" alt="Logo BAGAYA-Tech">
+                <span>BAGAYA-Tech</span>
+            </a>
+
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#ordinateurs">Nos ordinateurs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+
+        <div>
+            <h1>La technologie à votre portée</h1>
+
+            <p>
+                Découvrez notre sélection d'ordinateurs
+                performants adaptés à vos besoins.
+            </p>
+
+            <a href="#ordinateurs" class="btn">
+                Découvrir nos offres
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- CATALOGUE -->
+    <section class="products-section" id="ordinateurs">
+
+        <h2>Nos ordinateurs disponibles</h2>
+
+        <p class="subtitle">
+            Découvrez nos ordinateurs sous différents angles.
         </p>
-        <a href="#ordinateurs" class="btn">Découvrir nos offres</a>
-    </div>
-</section>
 
-<!-- SECTION PRODUITS -->
-<section class="products-section" id="ordinateurs">
 
-    <h2>Nos ordinateurs disponibles</h2>
-    <p class="subtitle">Trouvez l'ordinateur qui vous correspond.</p>
+        <!-- FILTRES -->
+        <div class="filters">
 
-    <!-- FILTRES -->
-    <div class="filters">
-        <button class="filter active" data-brand="Tous">Tous</button>
-        <button class="filter" data-brand="Dell">Dell</button>
-        <button class="filter" data-brand="HP">HP</button>
-        <button class="filter" data-brand="Lenovo">Lenovo</button>
-    </div>
+            <button class="filter active" data-brand="Tous">
+                Tous
+            </button>
 
-    <!-- PRODUITS GENERES PAR JAVASCRIPT -->
-    <div class="products-container" id="productsContainer"></div>
+            <button class="filter" data-brand="Dell">
+                Dell
+            </button>
 
-</section>
+            <button class="filter" data-brand="HP">
+                HP
+            </button>
 
-<!-- CONTACT -->
-<section class="contact" id="contact">
-    <h2>Besoin d'un ordinateur ?</h2>
-    <p>Contactez BAGAYA-Tech pour plus d'informations.</p>
+            <button class="filter" data-brand="Lenovo">
+                Lenovo
+            </button>
 
-    <a href="https://wa.me/226XXXXXXXX"
-       class="btn" target="_blank">
-        Nous contacter sur WhatsApp
-    </a>
-</section>
+        </div>
 
-<!-- FOOTER -->
-<footer>
-    <p>© 2026 BAGAYA-Tech - Tous droits réservés.</p>
-</footer>
 
-<script src="script.js"></script>
-```
+        <!-- PRODUITS -->
+        <div class="products-container" id="productsContainer"></div>
 
-\</body>
-\</html>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Besoin d'un ordinateur ?</h2>
+
+        <p>
+            Contactez BAGAYA-Tech pour plus d'informations.
+        </p>
+
+        <a href="https://wa.me/226XXXXXXXX"
+           class="btn"
+           target="_blank">
+            Nous contacter sur WhatsApp
+        </a>
+
+    </section>
+
+
+    <!-- PIED DE PAGE -->
+    <footer>
+
+        <div class="footer-logo">
+            <img src="images/logo.png" alt="BAGAYA-Tech">
+            <span>BAGAYA-Tech</span>
+        </div>
+
+        <p>© 2026 BAGAYA-Tech - Tous droits réservés.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
